@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shopverse.app.presentation.login.LoginViewModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-02-19T11:58:13.661Z" hostname="DESKTOP-UQDGKEM" time="0.041">
+  <properties/>
+  <testcase name="deve mostrar erro quando login falha" classname="com.shopverse.app.presentation.login.LoginViewModelTest" time="0.029"/>
+  <testcase name="deve fazer login com sucesso" classname="com.shopverse.app.presentation.login.LoginViewModelTest" time="0.006"/>
+  <testcase name="deve atualizar username" classname="com.shopverse.app.presentation.login.LoginViewModelTest" time="0.0"/>
+  <testcase name="deve limpar erro ao alterar campos" classname="com.shopverse.app.presentation.login.LoginViewModelTest" time="0.004"/>
+  <testcase name="deve atualizar password" classname="com.shopverse.app.presentation.login.LoginViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

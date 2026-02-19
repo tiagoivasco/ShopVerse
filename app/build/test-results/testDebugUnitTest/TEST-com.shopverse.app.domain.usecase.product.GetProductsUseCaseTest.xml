@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shopverse.app.domain.usecase.product.GetProductsUseCaseTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-19T11:58:13.387Z" hostname="DESKTOP-UQDGKEM" time="0.064">
+  <properties/>
+  <testcase name="deve usar valores padrão quando não especificado" classname="com.shopverse.app.domain.usecase.product.GetProductsUseCaseTest" time="0.047"/>
+  <testcase name="deve retornar lista de produtos com sucesso" classname="com.shopverse.app.domain.usecase.product.GetProductsUseCaseTest" time="0.01"/>
+  <testcase name="deve retornar erro quando repository falha" classname="com.shopverse.app.domain.usecase.product.GetProductsUseCaseTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

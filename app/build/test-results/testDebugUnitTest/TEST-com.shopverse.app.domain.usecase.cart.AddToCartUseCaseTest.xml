@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shopverse.app.domain.usecase.cart.AddToCartUseCaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-19T11:58:13.308Z" hostname="DESKTOP-UQDGKEM" time="0.076">
+  <properties/>
+  <testcase name="deve adicionar produto ao carrinho com sucesso" classname="com.shopverse.app.domain.usecase.cart.AddToCartUseCaseTest" time="0.061"/>
+  <testcase name="deve falhar quando quantidade é negativa" classname="com.shopverse.app.domain.usecase.cart.AddToCartUseCaseTest" time="0.003"/>
+  <testcase name="deve falhar quando quantidade é zero" classname="com.shopverse.app.domain.usecase.cart.AddToCartUseCaseTest" time="0.003"/>
+  <testcase name="deve usar quantidade padrão 1 quando não especificado" classname="com.shopverse.app.domain.usecase.cart.AddToCartUseCaseTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

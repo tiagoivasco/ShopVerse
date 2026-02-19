@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shopverse.app.presentation.home.HomeViewModelTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-02-19T11:58:13.456Z" hostname="DESKTOP-UQDGKEM" time="0.203">
+  <properties/>
+  <testcase name="deve marcar como última página quando retorna menos que PAGE_SIZE" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.112"/>
+  <testcase name="deve validar que loadNextPage verifica se já está carregando" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.014"/>
+  <testcase name="deve carregar próxima página quando não está na última" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.01"/>
+  <testcase name="deve carregar produtos na inicialização" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.008"/>
+  <testcase name="deve carregar contador do carrinho na inicialização" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.01"/>
+  <testcase name="deve recarregar produtos ao selecionar categoria" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.01"/>
+  <testcase name="deve mostrar erro quando falha ao carregar produtos" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.008"/>
+  <testcase name="deve adicionar produto ao carrinho e atualizar contador" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.021"/>
+  <testcase name="deve carregar categorias na inicialização" classname="com.shopverse.app.presentation.home.HomeViewModelTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

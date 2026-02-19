@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.shopverse.app.domain.usecase.auth.LoginUseCaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-19T11:58:13.144Z" hostname="DESKTOP-UQDGKEM" time="0.161">
+  <properties/>
+  <testcase name="deve fazer login com sucesso" classname="com.shopverse.app.domain.usecase.auth.LoginUseCaseTest" time="0.148"/>
+  <testcase name="deve falhar quando username está vazio" classname="com.shopverse.app.domain.usecase.auth.LoginUseCaseTest" time="0.002"/>
+  <testcase name="deve falhar quando senha tem menos de 3 caracteres" classname="com.shopverse.app.domain.usecase.auth.LoginUseCaseTest" time="0.003"/>
+  <testcase name="deve aceitar senha com exatamente 3 caracteres" classname="com.shopverse.app.domain.usecase.auth.LoginUseCaseTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
